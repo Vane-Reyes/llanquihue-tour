@@ -28,12 +28,13 @@ public class GestorDatos {
                     String comuna = datos[3];
                     String coordenadas = datos[4];
                     String referencia = datos[5];
+                    // Datos del guía asociado al tour
                     String nombreGuia = datos[6];
                     int edad = Integer.parseInt(datos[7]);
-                    if (edad < 18) throw new IllegalArgumentException();
+                    if (edad < 18) throw new IllegalArgumentException(); // valida que el guía tenga al menos 18 años.
                     String correo = datos[8];
-                    int anosExperiencia = Integer.parseInt(datos[9]);
-                    if (anosExperiencia < 1) throw new IllegalArgumentException();// convierte texto a número
+                    int anosExperiencia = Integer.parseInt(datos[9]);// convierte texto a número
+                    if (anosExperiencia < 1) throw new IllegalArgumentException();// valida que el guía tenga al menos 1 año de experiencia.
                     boolean tieneRegistroOficial = Boolean.parseBoolean(datos[10]);
                     String idiomas = datos[11];
                     String especialidad = datos[12];

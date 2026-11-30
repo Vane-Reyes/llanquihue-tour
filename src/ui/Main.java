@@ -2,6 +2,7 @@ package ui;
 
 import data.GestorDatos;
 import service.TourService;
+import data.GestorServicios;
 
 public class Main {
     public static void main(String[] args) {
@@ -23,7 +24,12 @@ public class Main {
             System.out.println(gestor.buscar("Sendero Petrohue"));
         }catch (Exception e){
             System.out.println("No fue posible cargar el listado: " + e.getMessage());
-        }  
+        }
+
+        //Imprime todos los Servicios Turísticos
+        GestorServicios crearServicio = new GestorServicios();
+        System.out.println("\n===== TODOS LOS SERVICIOS TURÍSTICOS =====\n");
+        for (var servicio : crearServicio.crearServicios()) System.out.println(servicio);
     }
 }
 
