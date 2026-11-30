@@ -7,13 +7,16 @@ public class Tour {
     private int precio;
     //Composición: traer clase Lugar como atributo de Tour
     private Lugar lugar;
+    //Composición: traer clase Guia como atributo de Tour
+    private Guia guia;
 
-    // Constructor: inicializa los cuatro atributos del tour
-    public Tour(String nombre, String tipo, int precio, Lugar lugar) {
+    // Constructor: inicializa los atributos del tour
+    public Tour(String nombre, String tipo, int precio, Lugar lugar, Guia guia) {
         this.nombre = nombre;
         this.tipo = tipo;
         setPrecio(precio);
         this.lugar = lugar;
+        this.guia = guia;
     }
 
     public String getNombre() {
@@ -51,9 +54,17 @@ public class Tour {
         this.lugar = lugar;
     }
 
+    public Guia getGuia() {
+        return guia;
+    }
+
+    public void setGuia(Guia guia) {
+        this.guia = guia;
+    }
+
     // Muestra el tour en formato legible: nombre | tipo | precio
     @Override
     public String toString() {
-        return nombre + " | " + tipo + " | $" + precio + "\n" + lugar + "\n";
+        return nombre + " | " + tipo + " | $" + precio + "\n" + lugar + "\n" + guia + "\n";
     }
 }

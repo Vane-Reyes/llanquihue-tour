@@ -23,7 +23,7 @@ public class Main {
             System.out.println(gestor.buscar("Sendero Petrohue"));
         }catch (Exception e){
             System.out.println("No fue posible cargar el listado: " + e.getMessage());
-        }
+        }  
     }
 }
 

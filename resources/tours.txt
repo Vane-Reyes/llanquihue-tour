@@ -1,7 +1,7 @@
-Isla Huar;Lacustre;15000;Calbuco;-41.47,-72.95;Acceso en lancha desde Calbuco
-Ruta de los Volcanes;Aventura;25000;Puerto Varas;-41.10,-72.70;Salida desde el centro de Puerto Varas
-Degustacion de Quesillos;Gastronomico;12000;Frutillar;-41.12,-73.02;Mercado local de Frutillar
-Cruce del Lago Llanquihue;Lacustre;30000;Puerto Octay;-41.00,-72.87;Embarcadero de Puerto Octay
-Sendero Petrohue;Cultural;18000;Puerto Varas;-41.13,-72.39;Entrada Parque Nacional Vicente Pérez Rosales
-Mirador Osorno;Panoramico;quince mil;Puerto Varas;-41.09,-72.49;Vista al volcán Osorno
-Paseo Nocturno;Nocturno;0;Frutillar;-41.11,-73.03;Costanera de Frutillar
+Isla Huar;Lacustre;15000;Calbuco;-41.47,-72.95;Acceso en lancha desde Calbuco;Patricio Soto;34;patricio.soto@llanquihuetour.cl;10;true;Español, Inglés;Paseos lacustres
+Ruta de los Volcanes;Aventura;25000;Puerto Varas;-41.10,-72.70;Salida desde el centro de Puerto Varas;Camila Vidal;29;camila.vidal@llanquihuetour.cl;6;true;Español, Inglés, Alemán;Trekking y rutas de montaña
+Degustacion de Quesillos;Gastronomico;12000;Frutillar;-41.12,-73.02;Mercado local de Frutillar;Matías Oyarzún;41;matias.oyarzun@llanquihuetour.cl;15;true;Español;Gastronomía local
+Cruce del Lago Llanquihue;Lacustre;30000;Puerto Octay;-41.00,-72.87;Embarcadero de Puerto Octay;Fernanda Bravo;37;fernanda.bravo@llanquihuetour.cl;12;true;Español, Inglés;Navegación lacustre
+Sendero Petrohue;Cultural;18000;Puerto Varas;-41.13,-72.39;Entrada Parque Nacional Vicente Pérez Rosales;Ignacio Muñoz;45;ignacio.munoz@llanquihuetour.cl;20;true;Español, Inglés, Mapudungun;Patrimonio cultural y mapuche
+Mirador Osorno;Panoramico;quince mil;Puerto Varas;-41.09,-72.49;Vista al volcán Osorno;Pedro Haro;30;pedro.haro@llanquihuetour.cl;5;true;Español;Panorámicas
+Paseo Nocturno;Nocturno;0;Frutillar;-41.11,-73.03;Costanera de Frutillar;Lucía Vera;28;lucia.vera@llanquihuetour.cl;3;false;Español;Paseos nocturnos

@@ -1,5 +1,6 @@
 package data;
 
+import model.Guia;
 import model.Lugar;
 import model.Tour;
 import java.io.BufferedReader;
@@ -27,10 +28,19 @@ public class GestorDatos {
                     String comuna = datos[3];
                     String coordenadas = datos[4];
                     String referencia = datos[5];
+                    String nombreGuia = datos[6];
+                    int edad = Integer.parseInt(datos[7]);
+                    if (edad < 18) throw new IllegalArgumentException();
+                    String correo = datos[8];
+                    int anosExperiencia = Integer.parseInt(datos[9]);
+                    if (anosExperiencia < 1) throw new IllegalArgumentException();// convierte texto a número
+                    boolean tieneRegistroOficial = Boolean.parseBoolean(datos[10]);
+                    String idiomas = datos[11];
+                    String especialidad = datos[12];
 
 
                     // Crea el objeto Tour y lo agrega a la colección
-                    tours.add(new Tour(nombre, tipo, precio, new Lugar(comuna, coordenadas, referencia)));
+                    tours.add(new Tour(nombre, tipo, precio, new Lugar(comuna, coordenadas, referencia), new Guia(nombreGuia, edad, correo, anosExperiencia, tieneRegistroOficial, idiomas, especialidad)));
                 }catch (IllegalArgumentException e){
                     System.out.println("\nLínea con datos inválidos, se omite: " + linea);
 

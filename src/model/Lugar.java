@@ -45,7 +45,7 @@ public class Lugar {
 
     @Override
     public String toString() {
-        return "-----Información del Lugar-----\n" +
+        return "\n-----Información del Lugar-----\n" +
                 "Comuna: " + comuna + '\n' +
                 "Coordenada: " + coordenada + '\n' +
                 "Referencia: " + referencia;
