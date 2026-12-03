@@ -8,12 +8,8 @@ public class ServicioTuristico {
 
     //Constructor con atributos
     public ServicioTuristico(String nombre, int duracionHoras) {
-        this.nombre = nombre;
+        setNombre(nombre);
         setDuracionHoras(duracionHoras);
-    }
-
-    //Constructor por defecto
-    public ServicioTuristico() {
     }
 
     public String getNombre() {
@@ -21,7 +17,9 @@ public class ServicioTuristico {
     }
 
     public void setNombre(String nombre) {
-        this.nombre = nombre;
+        if (nombre == null || nombre.isBlank())
+            throw new IllegalArgumentException("El servicio debe tener un nombre");
+        this.nombre = nombre.trim();
     }
 
     public int getDuracionHoras() {
@@ -37,7 +35,7 @@ public class ServicioTuristico {
 
     @Override
     public String toString() {
-        return "\n::::: " + nombre + ":::::" +
+        return "\n::::: " + nombre + " :::::" +
                 "\nDuración: " + duracionHoras +  " horas";
     }
 }

@@ -8,11 +8,7 @@ public class ExcursionCultural extends ServicioTuristico{
     //Constructor con atributos
     public ExcursionCultural(String nombre, int duracionHoras, String lugarHistorico) {
         super(nombre, duracionHoras);
-        this.lugarHistorico = lugarHistorico;
-    }
-
-    //Constructor por defecto
-    public ExcursionCultural() {
+        setLugarHistorico(lugarHistorico);
     }
 
     public String getLugarHistorico() {
@@ -20,7 +16,9 @@ public class ExcursionCultural extends ServicioTuristico{
     }
 
     public void setLugarHistorico(String lugarHistorico) {
-        this.lugarHistorico = lugarHistorico;
+        if (lugarHistorico == null || lugarHistorico.isBlank())
+            throw new IllegalArgumentException("Se debe ingresar el nombre de un lugar histórico");
+        this.lugarHistorico = lugarHistorico.trim();
     }
 
     @Override

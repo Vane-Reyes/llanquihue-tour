@@ -11,10 +11,6 @@ public class RutaGastronomica extends ServicioTuristico{
         setNumeroDeParadas(numeroDeParadas);
     }
 
-    //Constructor por defecto
-    public RutaGastronomica(){
-    }
-
     public int getNumeroDeParadas() {
         return numeroDeParadas;
     }

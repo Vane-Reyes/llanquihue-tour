@@ -8,12 +8,7 @@ public class PaseoLacustre extends ServicioTuristico{
     //Constructor con atributos
     public PaseoLacustre(String nombre, int duracionHoras, String tipoEmbarcacion) {
         super(nombre, duracionHoras);
-        this.tipoEmbarcacion = tipoEmbarcacion;
-    }
-
-    //Constructor por defecto
-    public PaseoLacustre(){
-
+        setTipoEmbarcacion(tipoEmbarcacion);
     }
 
     public String getTipoEmbarcacion() {
@@ -21,7 +16,9 @@ public class PaseoLacustre extends ServicioTuristico{
     }
 
     public void setTipoEmbarcacion(String tipoEmbarcacion) {
-        this.tipoEmbarcacion = tipoEmbarcacion;
+        if (tipoEmbarcacion == null || tipoEmbarcacion.isBlank())
+            throw new IllegalArgumentException("Se debe ingresar el tipo de embarcación");
+        this.tipoEmbarcacion = tipoEmbarcacion.trim();
     }
 
     @Override
