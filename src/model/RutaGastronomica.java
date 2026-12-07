@@ -28,4 +28,11 @@ public class RutaGastronomica extends ServicioTuristico{
                 "\nTipo de experiencia: Ruta Gastronómica." +
                 "\nNúmero de paradas: " + numeroDeParadas + "\n";
     }
+
+    //Sobreescritura
+    @Override
+    public void mostrarInformacion(){
+        super.mostrarInformacion();
+        System.out.println("Tipo de experiencia: Ruta Gastronómica." + "\nNúmero de paradas: " + numeroDeParadas + "\n");
+    }
 }

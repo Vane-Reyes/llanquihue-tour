@@ -27,4 +27,11 @@ public class ExcursionCultural extends ServicioTuristico{
                 "\nTipo de experiencia: Excursión Cultural" +
                 "\nLugar Historico: " + lugarHistorico + "\n";
     }
+
+    //Sobreescritura
+    @Override
+    public void mostrarInformacion(){
+        super.mostrarInformacion();
+        System.out.println("Tipo de experiencia: Excursión Cultural" + "\nLugar Historico: " + lugarHistorico + "\n");
+    }
 }

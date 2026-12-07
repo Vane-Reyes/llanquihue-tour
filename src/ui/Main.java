@@ -1,6 +1,8 @@
 package ui;
 
 import data.GestorDatos;
+import model.RutaGastronomica;
+import model.ServicioTuristico;
 import service.TourService;
 import data.GestorServicios;
 
@@ -27,9 +29,19 @@ public class Main {
         }
 
         //Imprime todos los Servicios Turísticos
-        GestorServicios crearServicio = new GestorServicios();
+        GestorServicios listarServicio = new GestorServicios();
         System.out.println("\n===== TODOS LOS SERVICIOS TURÍSTICOS =====\n");
-        for (var servicio : crearServicio.crearServicios()) System.out.println(servicio);
+        //Recorre los servicios turísticos con el instanceof
+        for (ServicioTuristico tour : listarServicio.crearServicios()) {
+            if (tour instanceof RutaGastronomica) {
+                RutaGastronomica gastronomia = (RutaGastronomica) tour;
+                System.out.println("::: Ruta Gastronómica :::");
+                gastronomia.mostrarInformacion();
+            } else {
+                System.out.println("::: Otros Tours :::");
+                tour.mostrarInformacion();
+            }
+        }
     }
 }
 

@@ -3,8 +3,8 @@ package model;
 //Clase ServicioTuristico, superclase que representa un servicio turístico genérico
 //Se utilizará como base para las subclases RutaGastronomica, PaseoLacustre y ExcursionCultural
 public class ServicioTuristico {
-    private String nombre;
-    private int duracionHoras;
+    protected String nombre;
+    protected int duracionHoras;
 
     //Constructor con atributos
     public ServicioTuristico(String nombre, int duracionHoras) {
@@ -37,5 +37,10 @@ public class ServicioTuristico {
     public String toString() {
         return "\n::::: " + nombre + " :::::" +
                 "\nDuración: " + duracionHoras +  " horas";
+    }
+
+    //Método que muestra la información básica del servicio
+    public void mostrarInformacion(){
+        System.out.println("Servicio: " + nombre + " (Duración: " + duracionHoras + " horas)");
     }
 }
