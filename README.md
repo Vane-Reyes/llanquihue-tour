@@ -35,3 +35,4 @@ https://github.com/Vane-Reyes/llanquihue-tour
 - `Versión 3: 30/11/2026` — Clases Persona y Guia (herencia y composición), en respuesta al feedback de la Sumativa 2.
 - `Versión 4: 30/11/2026` — Jerarquía de herencia con ServicioTuristico, RutaGastronomica, PaseoLacustre y ExcursionCultural.
 - `Versión 5: 07/12/2026` — Método mostrarInformacion() sobrescrito en la jerarquía de ServicioTuristico, colección polimórfica (List<ServicioTuristico>) en GestorServicios, recorrido con for-each en Main.
+- `Versión 6: 12/12/2026` — Simplifica el recorrido de servicios en Main, aplicando polimorfismo puro (sin instanceof), según feedback de la Actividad Formativa 5.

@@ -1,7 +1,6 @@
 package ui;
 
 import data.GestorDatos;
-import model.RutaGastronomica;
 import model.ServicioTuristico;
 import service.TourService;
 import data.GestorServicios;
@@ -24,23 +23,15 @@ public class Main {
             //Buscar tour por su nombre
             System.out.println("===BUSQUEDA SENDERO PETROHUE===");
             System.out.println(gestor.buscar("Sendero Petrohue"));
-        }catch (Exception e){
+        } catch (Exception e) {
             System.out.println("No fue posible cargar el listado: " + e.getMessage());
         }
 
         //Imprime todos los Servicios Turísticos
         GestorServicios listarServicio = new GestorServicios();
         System.out.println("\n===== TODOS LOS SERVICIOS TURÍSTICOS =====\n");
-        //Recorre los servicios turísticos con el instanceof
         for (ServicioTuristico tour : listarServicio.crearServicios()) {
-            if (tour instanceof RutaGastronomica) {
-                RutaGastronomica gastronomia = (RutaGastronomica) tour;
-                System.out.println("::: Ruta Gastronómica :::");
-                gastronomia.mostrarInformacion();
-            } else {
-                System.out.println("::: Otros Tours :::");
-                tour.mostrarInformacion();
-            }
+            tour.mostrarInformacion();
         }
     }
 }

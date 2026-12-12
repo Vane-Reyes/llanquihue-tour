@@ -31,7 +31,8 @@ public class PaseoLacustre extends ServicioTuristico{
     //Sobreescritura
     @Override
     public void mostrarInformacion(){
+        System.out.println("::: Paseo Lacustre :::");
         super.mostrarInformacion();
-        System.out.println("Tipo de experiencia: Paseo Lacustre." + "\nTipo de embarcación: " + tipoEmbarcacion + "\n");
+        System.out.println("Tipo de embarcación: " + tipoEmbarcacion + "\n");
     }
 }
