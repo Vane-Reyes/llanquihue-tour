@@ -1,5 +1,7 @@
 package model;
 
+//Clase Vehiculo, representa un vehículo operativo de la agencia
+//No hereda de ninguna clase (no es una Persona), solo implementa Registrable
 public class Vehiculo implements Registrable{
     private String tipo;
     private String marca;

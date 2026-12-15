@@ -1,5 +1,7 @@
 package model;
 
+//Clase Equipamiento, representa un implemento turístico (ej. bastones, carpas)
+//No hereda de ninguna clase, solo implementa Registrable
 public class Equipamiento implements Registrable{
     private String nombreEquipamiento;
     private int cantidadDisponible;

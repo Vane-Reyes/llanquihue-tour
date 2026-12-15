@@ -35,6 +35,7 @@ public class Main {
             tour.mostrarInformacion();
         }
 
+        //Abre la interfaz gráfica para registrar y visualizar entidades
         SwingUtilities.invokeLater(() -> new VentanaLlanquihueTour().setVisible(true));
     }
 }

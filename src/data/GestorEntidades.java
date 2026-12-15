@@ -7,6 +7,7 @@ import model.Vehiculo;
 
 import java.util.ArrayList;
 
+//Clase que administra una colección polimórfica de entidades Registrable (Guia, Vehiculo, Equipamiento)
 public class GestorEntidades {
     private final ArrayList<Registrable> registros = new ArrayList<>();
 

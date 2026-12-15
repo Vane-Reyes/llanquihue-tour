@@ -9,6 +9,7 @@ import model.Vehiculo;
 import javax.swing.*;
 import java.awt.*;
 
+//Interfaz gráfica (JFrame) para registrar y visualizar entidades Registrable (Vehiculo y Equipamiento)
 public class VentanaLlanquihueTour extends JFrame {
     private final GestorEntidades gestor = new GestorEntidades();
 
@@ -57,6 +58,7 @@ public class VentanaLlanquihueTour extends JFrame {
 
         pack();
 
+        //Cambia las etiquetas y limpia los campos según el tipo seleccionado en el combo
         tipoEntidad.addActionListener(e -> {
             String seleccion = (String) tipoEntidad.getSelectedItem();
             if (seleccion.equals("Equipamiento")){
@@ -73,6 +75,7 @@ public class VentanaLlanquihueTour extends JFrame {
             campo3.setText("");
         });
 
+        //Crea la entidad según el tipo seleccionado y la agrega al gestor
         agregar.addActionListener(e -> {
             try {
                 String seleccion = (String) tipoEntidad.getSelectedItem();
@@ -89,7 +92,8 @@ public class VentanaLlanquihueTour extends JFrame {
             }
         });
 
-listar.addActionListener(e -> {
+        //Muestra el resumen de lo registrado: por consola (con instanceof) y en la ventana (con toString)
+        listar.addActionListener(e -> {
     salida.setText("");
     gestor.mostrarRegistro();
     for (Registrable r : gestor.getRegistros()){
