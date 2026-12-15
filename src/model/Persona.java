@@ -1,7 +1,7 @@
 package model;
 
 //Clase Persona, que tiene atributos para entregar información personal
-//Se utilizará como atributo en la clase Guia
+//Se utilizará como herencia en la clase Guia
 public class Persona {
     private String nombre;
     private int edad;
@@ -12,10 +12,6 @@ public class Persona {
         this.nombre = nombre;
         setEdad(edad);
         this.correo = correo;
-    }
-
-    //Constructor por defecto
-    public Persona(){
     }
 
     public String getNombre() {

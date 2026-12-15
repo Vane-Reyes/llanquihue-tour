@@ -1,5 +1,6 @@
 package ui;
 
+import javax.swing.SwingUtilities;
 import data.GestorDatos;
 import model.ServicioTuristico;
 import service.TourService;
@@ -33,6 +34,8 @@ public class Main {
         for (ServicioTuristico tour : listarServicio.crearServicios()) {
             tour.mostrarInformacion();
         }
+
+        SwingUtilities.invokeLater(() -> new VentanaLlanquihueTour().setVisible(true));
     }
 }
 

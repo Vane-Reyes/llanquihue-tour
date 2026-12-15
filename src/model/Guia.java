@@ -2,7 +2,7 @@ package model;
 
 //Clase Guía, que tiene atributos para entregar información profesional
 //Hereda la clase persona / un guía ES una persona, por lo que se utiliza extends
-public class Guia extends Persona{
+public class Guia extends Persona implements Registrable{
     private int anosExperiencia;
     private boolean tieneRegistroOficial;
     private String idiomas;
@@ -15,11 +15,6 @@ public class Guia extends Persona{
         setTieneRegistroOficial(tieneRegistroOficial);
         this.idiomas = idiomas;
         this.especialidad = especialidad;
-    }
-
-    //Contructor por defecto
-    public Guia(){
-
     }
 
     public int getAnosExperiencia() {
@@ -72,5 +67,12 @@ public class Guia extends Persona{
                 "\nRegistro Oficial: " + estadoRegistro +
                 "\nIdiomas: " + idiomas +
                 "\nEspecialidad: " + especialidad;
+    }
+
+    @Override
+    public void mostrarResumen() {
+        System.out.println("Datos de Registro" + "\nTipo: Guía Turístico" + "\nNombre: " + getNombre() + "\nAños de experiencia:  " + anosExperiencia + "\nEspecialidad: " + especialidad);
+
+        System.out.println();
     }
 }
