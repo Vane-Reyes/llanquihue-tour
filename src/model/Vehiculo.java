@@ -60,7 +60,7 @@ public class Vehiculo implements Registrable{
     }
 
     @Override
-    public void mostrarResumen() {
-        System.out.println("Tipo: " + tipo + "\nMarca: " + marca + "\nPatente o código: " + patenteOCodigo);
+    public String mostrarResumen() {
+        return "Tipo: " + tipo + "\nMarca: " + marca + "\nPatente o código: " + patenteOCodigo;
     }
 }

@@ -70,9 +70,7 @@ public class Guia extends Persona implements Registrable{
     }
 
     @Override
-    public void mostrarResumen() {
-        System.out.println("Datos de Registro" + "\nTipo: Guía Turístico" + "\nNombre: " + getNombre() + "\nAños de experiencia:  " + anosExperiencia + "\nEspecialidad: " + especialidad);
-
-        System.out.println();
+    public String mostrarResumen() {
+        return "Datos de Registro" + "\nTipo: Guía Turístico" + "\nNombre: " + getNombre() + "\nAños de experiencia:  " + anosExperiencia + "\nEspecialidad: " + especialidad;
     }
 }

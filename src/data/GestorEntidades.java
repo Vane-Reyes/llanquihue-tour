@@ -23,10 +23,13 @@ public class GestorEntidades {
                 System.out.println(" -> Este es un Guía Turístico");
             } else if (r instanceof Vehiculo) {
                 System.out.println(" -> Este es un vehículo");
-            } else if (r instanceof Equipamiento) {
+            } else if (r instanceof Equipamiento equipo) {
                 System.out.println(" -> Este es un equipamiento");
+                if (equipo.getCantidadDisponible() == 0) {
+                    System.out.println(" SIN STOCK, POR FAVOR REPONER");
+                }
             }
-            r.mostrarResumen();
+            System.out.println(r.mostrarResumen());
             System.out.println("-----------------------------");
         }
         System.out.println();

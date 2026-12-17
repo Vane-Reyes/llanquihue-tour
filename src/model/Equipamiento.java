@@ -7,17 +7,17 @@ public class Equipamiento implements Registrable{
     private int cantidadDisponible;
     private String estado;
 
-    public Equipamiento(String nombreEquipamiento, int cantidadDisponible, String estado) {
-       setNombreEquipamiento(nombreEquipamiento);
-        setCantidadDisponible(cantidadDisponible);
+    public Equipamiento(String nombreEquipamiento, String cantidadTexto, String estado) {
+        setNombreEquipamiento(nombreEquipamiento);
+        setCantidadTexto(cantidadTexto);
         setEstado(estado);
     }
 
-    public String getNombreEquipamiento() {
+    public String getNombreEquipamiento(){
         return nombreEquipamiento;
     }
 
-    public void setNombreEquipamiento(String nombreEquipamiento) {
+    public void setNombreEquipamiento(String nombreEquipamiento){
         if (nombreEquipamiento == null){
             throw new IllegalArgumentException("El nombre no puede ser nulo.");
         }if (nombreEquipamiento.isBlank()) {
@@ -33,8 +33,6 @@ public class Equipamiento implements Registrable{
     public void setCantidadDisponible(int cantidadDisponible) {
         if (cantidadDisponible < 0){
             throw new IllegalArgumentException("La cantidad no puede ser menor a 0");
-        }if (cantidadDisponible == 0) {
-            System.out.println("NO HAY STOCK, POR FAVOR COMPRAR");
         }
         this.cantidadDisponible = cantidadDisponible;
     }
@@ -69,9 +67,10 @@ public class Equipamiento implements Registrable{
     }
 
     @Override
-    public void mostrarResumen() {
-        System.out.println("Nombre: " + nombreEquipamiento +
+    public String mostrarResumen() {
+        return "Nombre: " + nombreEquipamiento +
                 "\nCantidad disponible: " + cantidadDisponible +
-                "\nEstado: " + estado);
+                "\nEstado: " + estado;
+
     }
 }

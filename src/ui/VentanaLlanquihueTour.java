@@ -83,7 +83,7 @@ public class VentanaLlanquihueTour extends JFrame {
                 if (seleccion.equals("Vehículo")){
                     nuevo = new Vehiculo(campo1.getText(), campo2.getText(), campo3.getText());
                 }else {
-                    nuevo = new Equipamiento(campo1.getText(), Integer.parseInt(campo2.getText()), campo3.getText());
+                    nuevo = new Equipamiento(campo1.getText(), campo2.getText(), campo3.getText());
                 }
                 gestor.agregar(nuevo);
                 JOptionPane.showMessageDialog(this, "Registro agregado correctamente.");
@@ -97,7 +97,7 @@ public class VentanaLlanquihueTour extends JFrame {
     salida.setText("");
     gestor.mostrarRegistro();
     for (Registrable r : gestor.getRegistros()){
-        salida.append(r.toString() + "\n\n");
+        salida.append(r.mostrarResumen() + "\n\n");
     }
 });
     }
